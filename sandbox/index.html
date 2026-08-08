@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sandbox Mode tester guide for Utopic Game.">
+  <meta property="og:title" content="Utopic Sandbox Mode — Quick Guide">
+  <meta property="og:description" content="A simple visual guide for testers using Utopic Sandbox Mode.">
+  <title>Utopic Sandbox Mode — Quick Guide</title>
+  <style>
+    :root{--bg:#f6f7fb;--card:#fff;--text:#1d2330;--muted:#6f7787;--line:#e8eaf0;--accent:#6f64f8;--soft:#efedff;--warn:#fff8e7}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(circle at 15% 0%,rgba(111,100,248,.13),transparent 30%),radial-gradient(circle at 85% 8%,rgba(92,205,255,.13),transparent 28%),var(--bg);line-height:1.6}.wrap{width:min(940px,calc(100% - 32px));margin:auto}header{text-align:center;padding:68px 0 34px}.toplink{display:inline-block;margin-bottom:18px;color:var(--accent);text-decoration:none;font-weight:800;font-size:14px}.badge{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--accent);font-weight:800;font-size:13px}h1{font-size:clamp(40px,7vw,66px);line-height:1;margin:18px 0 12px;letter-spacing:-.045em}.lead{max-width:650px;margin:auto;color:var(--muted);font-size:19px}section{margin:22px 0;padding:30px;border-radius:24px;background:rgba(255,255,255,.93);border:1px solid var(--line);box-shadow:0 20px 55px rgba(25,32,50,.07)}.label{font-size:12px;font-weight:900;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin:0 0 7px}h2{font-size:30px;margin:0;letter-spacing:-.025em}.sub{color:var(--muted);margin:8px 0 0}.path{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}.chip{padding:12px 17px;border-radius:14px;border:1px solid var(--line);background:#fff;font-weight:800}.chip.primary{background:var(--soft);color:#574ce5;border-color:#dcd8ff}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.tool{padding:19px;border:1px solid var(--line);border-radius:18px;background:#fff}.tool h3{margin:0 0 5px;font-size:18px}.tool p{margin:0;color:var(--muted);font-size:15px}.steps{display:grid;gap:13px;margin-top:22px}.step{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:17px;border-radius:17px;border:1px solid var(--line);background:#fff}.num{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:900}.step strong{font-size:17px}.step p{margin:3px 0 0;color:var(--muted)}code.block{display:block;margin-top:17px;padding:15px 17px;border-radius:14px;background:#262b38;color:#f5f6fa;overflow-wrap:anywhere;line-height:1.8}.warning{margin-top:15px;padding:15px 17px;border-radius:14px;background:var(--warn);color:#6e5819}.notes{margin-top:18px}.note{padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted)}.note:last-child{border-bottom:0}.note strong{color:var(--text)}footer{text-align:center;color:#9aa0ad;padding:10px 0 42px;font-size:13px}@media(max-width:650px){header{padding-top:48px}.grid{grid-template-columns:1fr}section{padding:23px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="toplink" href="../">← Utopic Documentation</a><br>
+      <div class="badge">Tester Guide</div>
+      <h1>Sandbox Mode</h1>
+      <p class="lead">A free decorate room for testers. No challenge, timer, score, or Submit — just build the room you want.</p>
+    </header>
+    <section><p class="label">Getting started</p><h2>Open Sandbox</h2><p class="sub">From the Main Menu, choose Sandbox instead of Start Game.</p><div class="path"><div class="chip">Main Menu</div><span>→</span><div class="chip primary">Sandbox</div></div></section>
+    <section><p class="label">Sandbox controls</p><h2>Four simple actions</h2><div class="grid"><div class="tool"><h3>Capture</h3><p>Saves two files: a PNG photo and a JSON file containing the room data.</p></div><div class="tool"><h3>Load</h3><p>Opens a saved .json file and rebuilds that room, replacing current decorations.</p></div><div class="tool"><h3>Reset</h3><p>Returns the room to an empty state so you can start again.</p></div><div class="tool"><h3>Home</h3><p>Returns you to the Main Menu.</p></div></div><p class="sub" style="text-align:center;margin-top:16px">Load, Reset, and Home will ask you to confirm first.</p></section>
+    <section><p class="label">Sharing a room</p><h2>Send your room to a developer</h2><div class="steps"><div class="step"><div class="num">1</div><div><strong>Decorate the room</strong><p>Build the layout you want to share.</p></div></div><div class="step"><div class="num">2</div><div><strong>Tap Capture</strong><p>Sandbox saves a PNG and a JSON file.</p></div></div><div class="step"><div class="num">3</div><div><strong>Send both matching files</strong><p>Use the pair with the same time in the filename.</p></div></div></div><code class="block">utopic_room_20260808_123045.png<br>utopic_room_20260808_123045.json</code><div class="warning"><strong>Important:</strong> Do not edit the JSON. The PNG is for looking; the JSON is what the developer uses to Load the room.</div></section>
+    <section><p class="label">Good to know</p><h2>A few quick notes</h2><div class="notes"><div class="note">Closing the browser or going Home does <strong>not</strong> keep the room unless you Captured it.</div><div class="note">If only one file downloads, allow downloads in the browser and Capture again.</div><div class="note">To reopen a room: Sandbox → <strong>Load</strong> → choose the <strong>.json</strong> file, not the PNG.</div></div></section>
+    <footer>Utopic Sandbox Mode · Quick Guide for Testers</footer>
+  </div>
+</body>
+</html>
